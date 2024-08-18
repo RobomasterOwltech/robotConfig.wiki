@@ -1,4 +1,5 @@
-# This page contains User guides for all the compatible boards.
+# Development Boards Documentation
+This page contains User guides for all the compatible boards.
 
 A user guide specifies how the pins on your processor are mapped to pins on the PCB in your .
 
