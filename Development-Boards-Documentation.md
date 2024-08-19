@@ -42,12 +42,16 @@ This boards are sold to the general public
 
 ## STM32H7
 
-[um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_1.pdf](https://github.com/user-attachments/files/16663356/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_1.pdf)
+[stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_1.pdf](https://github.com/user-attachments/files/16663356/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_1.pdf)
 
-[um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_2.pdf](https://github.com/user-attachments/files/16663364/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_2.pdf)
+[stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_2.pdf](https://github.com/user-attachments/files/16663364/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_2.pdf)
 
-[um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_3.pdf](https://github.com/user-attachments/files/16663373/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_3.pdf)
+[stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_3.pdf](https://github.com/user-attachments/files/16663373/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_3.pdf)
 
-[um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_4.pdf](https://github.com/user-attachments/files/16663390/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_4.pdf)
+[stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_4.pdf](https://github.com/user-attachments/files/16663390/um2217-description-of-stm32h7-hal-and-lowlayer-drivers-stmicroelectronics_4.pdf)
 
+# Register management
+[stm32-cortexm4-mcus-and-mpus-programming-manual-stmicroelectronics.pdf](https://github.com/user-attachments/files/16663604/stm32-cortexm4-mcus-and-mpus-programming-manual-stmicroelectronics.pdf)
+
+[stm32f7-series-and-stm32h7-series-cortexm7-processor-programming-manual-stmicroelectronics.pdf](https://github.com/user-attachments/files/16663611/stm32f7-series-and-stm32h7-series-cortexm7-processor-programming-manual-stmicroelectronics.pdf)
 
