@@ -14,12 +14,16 @@ Robomaster specific boards, while it is not obligatory to use them, they are a g
 
 
 ## Robomaster Type B
-[RoboMaster Development Board Type B User Guide.pdf](https://github.com/user-attachments/files/16647238/RoboMaster.Development.Board.Type.B.User.Guide.pdf)
+[Robomaster Development Board Type B User Guide.pdf](https://github.com/user-attachments/files/16647238/RoboMaster.Development.Board.Type.B.User.Guide.pdf)
 
 ![791edfd3-1321-45e4-83cc-c62b6452800e](https://github.com/user-attachments/assets/9d6d388e-f81e-49b1-b7e5-d93ae6bb0531)
 
 
 ## Robomaster Type C
+
+* ARM Chip: STM32F407. Family: Cortex™-M4 core.
+* STMicrochips product information: https://www.st.com/en/microcontrollers-microprocessors/stm32f407-417.html
+
 [RoboMaster Development Board Type C User Manual.pdf](https://github.com/user-attachments/files/16647252/RoboMaster.Development.Board.Type.C.User.Manual.pdf)
 
 ![1e81f76c04bf88644329e319a6e9df2b](https://github.com/user-attachments/assets/7e50a751-15bc-4417-ab14-65ba9dc3875b)
